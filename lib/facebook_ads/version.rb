@@ -19,11 +19,6 @@
 # FB:AUTOGEN
 
 module FacebookAds
-<<<<<<< HEAD
-  VERSION = '0.9.0.6'
-  API_VERSION = '9.0'
-=======
   VERSION = '0.10.0.0'
   API_VERSION = '10.0'
->>>>>>> b16d85e (Auto-generated ruby SDK code update)
 end
