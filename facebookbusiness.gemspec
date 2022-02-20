@@ -32,7 +32,7 @@ Gem::Specification.new do |s|
     'https://github.com/facebook/facebook-ruby-business-sdk'
   s.license = 'Nonstandard'
 
-  s.required_ruby_version = '> 2.4'
+  s.required_ruby_version = '>= 2.3'
 
   s.add_dependency 'concurrent-ruby', '~> 1.1'
   s.add_dependency 'faraday', '0.17.3'
